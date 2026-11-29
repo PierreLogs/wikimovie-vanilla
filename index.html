@@ -25,12 +25,91 @@
       <button id="botonModo" onclick="cambiarModo()">Modo oscuro / claro</button>
     </header>
 
-    <!-- ===== CONTENIDO: aquí va lo propio de esta página (B01) ===== -->
+    <!-- ===== CONTENIDO DE INICIO (B01) ===== -->
     <main id="contenido" class="bloque">
-      <h2 class="titulo-pagina">Inicio</h2>
-      <p class="subtitulo-pagina">Estrenos destacados, hora actual y lo que está en cartelera hoy.</p>
 
-      <!-- El contenido de esta página empieza aquí -->
+      <!-- 1. Carrusel de estrenos -->
+      <section id="carrusel">
+        <h2 class="titulo-seccion">Estrenos destacados</h2>
+        <div id="visor">
+          <button id="botonAnterior" class="boton">‹ Anterior</button>
+          <img id="imagenCarrusel" src="assets/images/carrusel-godzilla-minus-zero.jpg" alt="Estreno destacado" />
+          <button id="botonSiguiente" class="boton">Siguiente ›</button>
+        </div>
+        <!-- Un punto por cada imagen; el activo marca la que se ve -->
+        <div id="puntos">
+          <span class="punto activo"></span>
+          <span class="punto"></span>
+          <span class="punto"></span>
+          <span class="punto"></span>
+        </div>
+      </section>
+
+      <!-- 2. Reloj y cuenta regresiva, lado a lado -->
+      <section id="zonaTarjetas">
+
+        <!-- Reloj digital -->
+        <div id="tarjetaReloj" class="tarjeta">
+          <h3 class="subtitulo-tarjeta">Hora actual</h3>
+          <p id="hora" class="hora">19:45:10</p>
+          <p class="nota">Se actualiza cada segundo, para saber qué función alcanzas.</p>
+        </div>
+
+        <!-- Cuenta regresiva -->
+        <div id="tarjetaCuenta" class="tarjeta">
+          <h3 class="subtitulo-tarjeta">Próximo estreno</h3>
+          <p id="lineaEstreno" class="linea-estreno">Película por estrenar · 25 de diciembre de 2026</p>
+          <div class="contador">
+            <div class="caja-tiempo">
+              <div id="dias" class="numero">00</div>
+              <p class="etiqueta">Días</p>
+            </div>
+            <div class="caja-tiempo">
+              <div id="horas" class="numero">00</div>
+              <p class="etiqueta">Horas</p>
+            </div>
+            <div class="caja-tiempo">
+              <div id="minutos" class="numero">00</div>
+              <p class="etiqueta">Minutos</p>
+            </div>
+            <div class="caja-tiempo">
+              <div id="segundos" class="numero">00</div>
+              <p class="etiqueta">Segundos</p>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- 3. En cartelera hoy: 4 películas -->
+      <section id="carteleraHoy">
+        <div class="barra">
+          <h2 class="titulo-seccion">En cartelera hoy</h2>
+          <a id="botonVerTodo" class="boton" href="pages/cartelera.html">Ver toda la cartelera</a>
+        </div>
+        <div id="peliculas">
+          <div class="tarjeta-pelicula">
+            <img class="poster" src="assets/images/avengers-doomsday.jpg" alt="Avengers Doomsday" />
+            <p class="titulo-pelicula">Avengers Doomsday</p>
+            <p class="genero-pelicula">Acción · +14</p>
+          </div>
+          <div class="tarjeta-pelicula">
+            <img class="poster" src="assets/images/godzilla-minus-zero.jpg" alt="Godzilla Minus Zero" />
+            <p class="titulo-pelicula">Godzilla Minus Zero</p>
+            <p class="genero-pelicula">Animación · APT</p>
+          </div>
+          <div class="tarjeta-pelicula">
+            <img class="poster" src="assets/images/the-odyssey.jpg" alt="The Odyssey" />
+            <p class="titulo-pelicula">The Odyssey</p>
+            <p class="genero-pelicula">Aventura · +14</p>
+          </div>
+          <div class="tarjeta-pelicula">
+            <img class="poster" src="assets/images/the-hunger-games.jpg" alt="The Hunger Games" />
+            <p class="titulo-pelicula">The Hunger Games</p>
+            <p class="genero-pelicula">Ciencia ficción · +14</p>
+          </div>
+        </div>
+      </section>
 
     </main>
 
