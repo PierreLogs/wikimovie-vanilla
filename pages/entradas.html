@@ -1,48 +1,164 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-  <meta charset="UTF-8" />
-  <!-- Para que el celular use su ancho real (necesario para el responsive) -->
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>WikiMovie - Entradas y confitería</title>
-  <link rel="stylesheet" href="../css/style.css" />
-</head>
-<body>
-  <div id="contenedor">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Para que el celular use su ancho real (necesario para el responsive) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WikiMovie - Entradas y confitería</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <div id="contenedor">
+      <!-- ===== CABECERA: igual en todas las páginas, no se cambia ===== -->
+      <header id="cabecera" class="bloque">
+        <h1 id="logo">WikiMovie</h1>
+        <nav id="menu">
+          <a class="enlace-menu" href="../index.html">Inicio</a>
+          <a class="enlace-menu" href="cartelera.html">Cartelera</a>
+          <a class="enlace-menu" href="buscar.html">Buscar películas</a>
+          <a class="enlace-menu" href="mi-lista.html">Mi lista</a>
+          <a class="enlace-menu activo" href="entradas.html"
+            >Entradas y confitería</a
+          >
+          <a class="enlace-menu" href="acerca.html">Acerca de</a>
+          <a class="enlace-menu" href="contacto.html">Contacto</a>
+        </nav>
+        <button id="botonModo" onclick="cambiarModo()">
+          Modo oscuro / claro
+        </button>
+      </header>
 
-    <!-- ===== CABECERA: igual en todas las páginas, no se cambia ===== -->
-    <header id="cabecera" class="bloque">
-      <h1 id="logo">WikiMovie</h1>
-      <nav id="menu">
-        <a class="enlace-menu" href="../index.html">Inicio</a>
-        <a class="enlace-menu" href="cartelera.html">Cartelera</a>
-        <a class="enlace-menu" href="buscar.html">Buscar películas</a>
-        <a class="enlace-menu" href="mi-lista.html">Mi lista</a>
-        <a class="enlace-menu activo" href="entradas.html">Entradas y confitería</a>
-        <a class="enlace-menu" href="acerca.html">Acerca de</a>
-        <a class="enlace-menu" href="contacto.html">Contacto</a>
-      </nav>
-      <button id="botonModo" onclick="cambiarModo()">Modo oscuro / claro</button>
-    </header>
+      <!-- ===== CONTENIDO: aquí va lo propio de esta página (B03) ===== -->
+      <main id="contenido" class="bloque">
+        <h2 class="titulo-pagina">Entradas y confitería</h2>
+        <p class="subtitulo-pagina">
+          Elige tus entradas, combos y revisa el total de tu compra.
+        </p>
 
-    <!-- ===== CONTENIDO: aquí va lo propio de esta página (B03) ===== -->
-    <main id="contenido" class="bloque">
-      <h2 class="titulo-pagina">Entradas y confitería</h2>
-      <p class="subtitulo-pagina">Elige tus entradas y combos, y revisa el total de tu compra.</p>
+        <!-- El contenido de esta página empieza aquí -->
+        <div class="Grid__menu">
+          <section class="ticket">
+            <div class="menu__ticket">
+              <h3>Entradas</h3>
+              <article class="product ticket__general">
+                <img
+                  src="../assets/images/Entrada_General.JPG.png"
+                  alt="ticket de entrada general para cine"
+                />
+                <div class="ticket__general__text">
+                  <h4>Entrada general</h4>
+                  <p>S/ <span id="precioGeneral">25.00</span></p>
+                </div>
+                <button type="button">Agregar</button>
+              </article>
+              <article class="product ticket__kids">
+                <img
+                  src="../assets/images/entrada_niños.JPG.png"
+                  alt="ticket de entrada infantil para cine"
+                />
+                <div class="ticket__kids__text">
+                  <h4>Entrada niños</h4>
+                  <p>S/ <span id="precioNinos">16.00</span></p>
+                </div>
+                <button type="button">Agregar</button>
+              </article>
+              <article class="product ticket__ddd">
+                <img
+                  src="../assets/images/entrada_3D.JPG.png"
+                  alt="ticket de entrada 3D para cine"
+                />
+                <div class="ticket__ddd__text">
+                  <h4>Entrada 3D</h4>
+                  <p>S/ <span id="precioTresD">35.00</span></p>
+                </div>
+                <button type="button">Agregar</button>
+              </article>
+            </div>
+          </section>
+          <section class="snackbar">
+            <div class="menu__snackbar">
+              <h3>Confitería</h3>
+              <article class="product snackbar__personal">
+                <img
+                  src="../assets/images/combo_personal.jpg.png"
+                  alt="combo personal"
+                />
+                <div class="snackbar__personal__text">
+                  <h4>Combo personal</h4>
+                  <p>S/ <span id="precioPersonal">30.00</span></p>
+                </div>
+                <button type="button">Agregar</button>
+              </article>
+              <article class="product snackbar__duo">
+                <img src="../assets/images/combo_duo.jpg.png" alt="combo dúo" />
+                <div class="snackbar__duo__text">
+                  <h4>Combo dúo</h4>
+                  <p>S/ <span id="precioDuo">40.00</span></p>
+                </div>
+                <button type="button">Agregar</button>
+              </article>
+              <article class="product snackbar__big">
+                <img
+                  src="../assets/images/Canchita_grande.JPG.png"
+                  alt="combo grande"
+                />
+                <div class="snackbar__big__text">
+                  <h4>Combo grande</h4>
+                  <p>S/ <span id="precioGrande">55.00</span></p>
+                </div>
+                <button type="button">Agregar</button>
+              </article>
+            </div>
+          </section>
+          <section class="menu__cart">
+            <h3>Tu carrito</h3>
+            <div class="cart__cant">
+              <div class="cant__list">
+                <p>Tu carrito está vacío</p>
+              </div>
+              <div class="cant__total">
+                <h4>Total</h4>
+                <p>S/ <span id="cantTotal">0.00</span></p>
+              </div>
+            </div>
+            <div class="cart__btn">
+              <button type="button" class="btn__comprar">Comprar</button>
+              <button type="button" class="btn__vaciar">Vaciar Carrito</button>
+            </div>
+          </section>
+          <section class="menu__prices">
+            <h3 class="menu__prices__title">Precio en otra moneda</h3>
+            <label for="monto" class="menu__prices__label"
+              >Monto en soles (S/)</label
+            >
+            <input
+              type="number"
+              name="monto"
+              id="monto"
+              min="0"
+              step="0.01"
+              class="menu__prices__input"
+            />
+            <label for="options" class="menu__prices__label">Convertir a</label>
+            <select name="options" id="options" class="menu__prices__select">
+              <option value="USD" class="menu__prices__option">USD</option>
+              <option value="EUR" class="menu__prices__option">EUR</option>
+              <option value="GBP" class="menu__prices__option">GBP</option>
+            </select>
+            <button type="button">Convertir</button>
+            <p>Resultado: <span id="montoConvertido"></span></p>
+          </section>
+        </div>
+      </main>
 
-      <!-- El contenido de esta página empieza aquí -->
+      <!-- ===== PIE: igual en todas las páginas, no se cambia ===== -->
+      <footer id="pie">
+        WikiMovie · Proyecto final de Desarrollo de Entornos Web · CIBERTEC 2026
+      </footer>
+    </div>
 
-    </main>
-
-    <!-- ===== PIE: igual en todas las páginas, no se cambia ===== -->
-    <footer id="pie">
-      WikiMovie · Proyecto final de Desarrollo de Entornos Web · CIBERTEC 2026
-    </footer>
-
-  </div>
-
-  <!-- Código común: botón de modo oscuro / claro -->
-  <script src="../js/main.js"></script>
-  <!-- El JavaScript propio de esta página va aquí: ../js/entradas.js -->
-</body>
+    <!-- Código común: botón de modo oscuro / claro -->
+    <script src="../js/main.js"></script>
+    <!-- El JavaScript propio de esta página va aquí: ../js/entradas.js -->
+  </body>
 </html>
