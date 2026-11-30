@@ -30,7 +30,153 @@
       <h2 class="titulo-pagina">Cartelera</h2>
       <p class="subtitulo-pagina">Películas en exhibición, con filtros y control de edad por clasificación.</p>
 
-      <!-- El contenido de esta página empieza aquí -->
+      <!-- 1. Filtros: un campo de texto y tres listas -->
+      <section id="filtrosCartelera" class="panel">
+        <h3 class="subtitulo-tarjeta">Filtrar la cartelera</h3>
+        <div class="filtros">
+          <div class="campo-filtro">
+            <label for="filtroTitulo">Título</label>
+            <input id="filtroTitulo" class="campo" type="text" placeholder="Buscar por título" />
+          </div>
+          <div class="campo-filtro">
+            <label for="filtroGenero">Género</label>
+            <select id="filtroGenero" class="campo">
+              <option>Todos</option>
+              <option>Acción</option>
+              <option>Animación</option>
+              <option>Aventura</option>
+              <option>Ciencia ficción</option>
+              <option>Comedia</option>
+              <option>Drama</option>
+              <option>Fantasía</option>
+              <option>Terror</option>
+            </select>
+          </div>
+          <div class="campo-filtro">
+            <label for="filtroClasificacion">Clasificación</label>
+            <select id="filtroClasificacion" class="campo">
+              <option>Todas</option>
+              <option>APT</option>
+              <option>+14</option>
+              <option>+18</option>
+            </select>
+          </div>
+          <div class="campo-filtro">
+            <label for="filtroFormato">Formato</label>
+            <select id="filtroFormato" class="campo">
+              <option>Todos</option>
+              <option>2D</option>
+              <option>3D</option>
+            </select>
+          </div>
+        </div>
+        <p id="contador" class="contador-filtro">Mostrando 6 de 10 películas</p>
+      </section>
+
+      <!-- 2. Grilla de películas (izquierda) y calculadora de edad (derecha) -->
+      <div id="cartelera-layout">
+
+        <!-- Grilla: por ahora son 6 tarjetas fijas. Los filtros llegan con js/cartelera.js -->
+        <section id="area-peliculas">
+          <div id="peliculas">
+
+            <div class="tarjeta-pelicula">
+              <img class="poster" src="../assets/images/avengers-doomsday.jpg" alt="Avengers Doomsday" />
+              <p class="titulo-pelicula">Avengers Doomsday</p>
+              <p class="genero-pelicula">Acción · +14 · 2D</p>
+              <div class="horarios">
+                <button class="boton pequeno">15:30</button>
+                <button class="boton pequeno">18:00</button>
+                <button class="boton pequeno">20:45</button>
+              </div>
+            </div>
+
+            <div class="tarjeta-pelicula">
+              <img class="poster" src="../assets/images/godzilla-minus-zero.jpg" alt="Godzilla Minus Zero" />
+              <p class="titulo-pelicula">Godzilla Minus Zero</p>
+              <p class="genero-pelicula">Animación · APT · 3D</p>
+              <div class="horarios">
+                <button class="boton pequeno">15:30</button>
+                <button class="boton pequeno">18:00</button>
+                <button class="boton pequeno">20:45</button>
+              </div>
+            </div>
+
+            <div class="tarjeta-pelicula">
+              <img class="poster" src="../assets/images/the-odyssey.jpg" alt="The Odyssey" />
+              <p class="titulo-pelicula">The Odyssey</p>
+              <p class="genero-pelicula">Aventura · +14 · 2D</p>
+              <div class="horarios">
+                <button class="boton pequeno">15:30</button>
+                <button class="boton pequeno">18:00</button>
+                <button class="boton pequeno">20:45</button>
+              </div>
+            </div>
+
+            <div class="tarjeta-pelicula">
+              <img class="poster" src="../assets/images/the-hunger-games.jpg" alt="The Hunger Games" />
+              <p class="titulo-pelicula">The Hunger Games</p>
+              <p class="genero-pelicula">Ciencia ficción · +14 · 3D</p>
+              <div class="horarios">
+                <button class="boton pequeno">15:30</button>
+                <button class="boton pequeno">18:00</button>
+                <button class="boton pequeno">20:45</button>
+              </div>
+            </div>
+
+            <div class="tarjeta-pelicula">
+              <img class="poster" src="../assets/images/spider-man.jpg" alt="Spider-Man" />
+              <p class="titulo-pelicula">Spider-Man</p>
+              <p class="genero-pelicula">Acción · +14 · 2D</p>
+              <div class="horarios">
+                <button class="boton pequeno">15:30</button>
+                <button class="boton pequeno">18:00</button>
+                <button class="boton pequeno">20:45</button>
+              </div>
+            </div>
+
+            <div class="tarjeta-pelicula">
+              <img class="poster" src="../assets/images/resident-evil.jpg" alt="Resident Evil" />
+              <p class="titulo-pelicula">Resident Evil</p>
+              <p class="genero-pelicula">Terror · +18 · 3D</p>
+              <div class="horarios">
+                <button class="boton pequeno">15:30</button>
+                <button class="boton pequeno">18:00</button>
+                <button class="boton pequeno">20:45</button>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- Calculadora de edad -->
+        <aside id="panel-edad" class="panel">
+          <h3 class="subtitulo-tarjeta">¿Puedes entrar?</h3>
+
+          <label class="etiqueta-campo" for="fechaNac">Fecha de nacimiento</label>
+          <input id="fechaNac" class="campo" type="date" />
+
+          <label class="etiqueta-campo" for="peliculaEdad">Película</label>
+          <select id="peliculaEdad" class="campo">
+            <option>Avengers Doomsday (+14)</option>
+            <option>Godzilla Minus Zero (APT)</option>
+            <option>The Odyssey (+14)</option>
+            <option>The Hunger Games (+14)</option>
+            <option>Spider-Man (+14)</option>
+            <option>Resident Evil (+18)</option>
+            <option>The Rings of Power (+14)</option>
+            <option>Mobland (+18)</option>
+            <option>Model Citizen (APT)</option>
+            <option>Never Surrender (+18)</option>
+          </select>
+
+          <button id="botonCalcular" class="boton principal">Calcular edad</button>
+
+          <!-- Aquí se mostrará el resultado cuando esté js/cartelera.js -->
+          <p id="resultadoEdad" class="resultado-edad">Ingresa tu fecha de nacimiento, elige una película y presiona Calcular edad.</p>
+        </aside>
+
+      </div>
 
     </main>
 
