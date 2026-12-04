@@ -40,36 +40,43 @@
           <section class="ticket">
             <div class="menu__ticket">
               <h3>Entradas</h3>
-              <article class="product ticket__general">
-                <img
-                  src="../assets/images/Entrada_General.JPG.png"
-                  alt="ticket de entrada general para cine"
-                />
-                <div class="ticket__general__text">
-                  <h4>Entrada general</h4>
-                  <p>S/ <span id="precioGeneral">25.00</span></p>
+              <article class="product">
+                <div class="ticket__general__info">
+                  <img
+                    src="../assets/images/Entrada_General.png"
+                    alt="ticket de entrada general para cine"
+                  />
+                  <div class="general__info__text">
+                    <h4>Entrada general</h4>
+                    <p>S/ <span id="precioGeneral">25.00</span></p>
+                  </div>
+                </div>
+
+                <button type="button">Agregar</button>
+              </article>
+              <article class="product">
+                <div class="ticket__general__info">
+                  <img
+                    src="../assets/images/entrada_niños.png"
+                    alt="ticket de entrada infantil para cine"
+                  />
+                  <div class="general__info__text">
+                    <h4>Entrada niños</h4>
+                    <p>S/ <span id="precioNinos">16.00</span></p>
+                  </div>
                 </div>
                 <button type="button">Agregar</button>
               </article>
-              <article class="product ticket__kids">
-                <img
-                  src="../assets/images/entrada_niños.JPG.png"
-                  alt="ticket de entrada infantil para cine"
-                />
-                <div class="ticket__kids__text">
-                  <h4>Entrada niños</h4>
-                  <p>S/ <span id="precioNinos">16.00</span></p>
-                </div>
-                <button type="button">Agregar</button>
-              </article>
-              <article class="product ticket__ddd">
-                <img
-                  src="../assets/images/entrada_3D.JPG.png"
-                  alt="ticket de entrada 3D para cine"
-                />
-                <div class="ticket__ddd__text">
-                  <h4>Entrada 3D</h4>
-                  <p>S/ <span id="precioTresD">35.00</span></p>
+              <article class="product">
+                <div class="ticket__general__info">
+                  <img
+                    src="../assets/images/entrada_3D.png"
+                    alt="ticket de entrada 3D para cine"
+                  />
+                  <div class="general__info__text">
+                    <h4>Entrada 3D</h4>
+                    <p>S/ <span id="precioTresD">35.00</span></p>
+                  </div>
                 </div>
                 <button type="button">Agregar</button>
               </article>
@@ -78,33 +85,39 @@
           <section class="snackbar">
             <div class="menu__snackbar">
               <h3>Confitería</h3>
-              <article class="product snackbar__personal">
-                <img
-                  src="../assets/images/combo_personal.jpg.png"
-                  alt="combo personal"
-                />
-                <div class="snackbar__personal__text">
-                  <h4>Combo personal</h4>
-                  <p>S/ <span id="precioPersonal">30.00</span></p>
+              <article class="product">
+                <div class="snackbar__general__info">
+                  <img
+                    src="../assets/images/combo_personal.png"
+                    alt="combo personal"
+                  />
+                  <div class="general__info__text">
+                    <h4>Combo personal</h4>
+                    <p>S/ <span id="precioPersonal">30.00</span></p>
+                  </div>
                 </div>
                 <button type="button">Agregar</button>
               </article>
-              <article class="product snackbar__duo">
-                <img src="../assets/images/combo_duo.jpg.png" alt="combo dúo" />
-                <div class="snackbar__duo__text">
-                  <h4>Combo dúo</h4>
-                  <p>S/ <span id="precioDuo">40.00</span></p>
+              <article class="product">
+                <div class="snackbar__general__info">
+                  <img src="../assets/images/combo_duo.png" alt="combo dúo" />
+                  <div class="general__info__text">
+                    <h4>Combo dúo</h4>
+                    <p>S/ <span id="precioDuo">40.00</span></p>
+                  </div>
                 </div>
                 <button type="button">Agregar</button>
               </article>
-              <article class="product snackbar__big">
-                <img
-                  src="../assets/images/Canchita_grande.JPG.png"
-                  alt="combo grande"
-                />
-                <div class="snackbar__big__text">
-                  <h4>Combo grande</h4>
-                  <p>S/ <span id="precioGrande">55.00</span></p>
+              <article class="product">
+                <div class="snackbar__general__info">
+                  <img
+                    src="../assets/images/Canchita_grande.png"
+                    alt="combo grande"
+                  />
+                  <div class="snackbar__big__text">
+                    <h4>Combo grande</h4>
+                    <p>S/ <span id="precioGrande">55.00</span></p>
+                  </div>
                 </div>
                 <button type="button">Agregar</button>
               </article>
@@ -138,6 +151,7 @@
               min="0"
               step="0.01"
               class="menu__prices__input"
+              placeholder="0.00"
             />
             <label for="options" class="menu__prices__label">Convertir a</label>
             <select name="options" id="options" class="menu__prices__select">
