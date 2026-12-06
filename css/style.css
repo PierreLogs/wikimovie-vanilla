@@ -914,10 +914,6 @@ a.boton {
   color: var(--texto-suave);
 }
 
-.equipo {
-
-}
-
 .equipo > .equipo__cards{
   display: flex;
   justify-content: space-between;
@@ -936,6 +932,20 @@ a.boton {
   width:80px;
   border-radius: 50%;
   margin-bottom: 5px;
+}
+
+.datos {
+  display: flex;
+  flex-direction: column;
+  gap:7px;
+}
+
+.datos > p{
+  color: var(--texto-suave);
+}
+
+.datos > p > strong {
+  color: var(--texto);
 }
 
 .tecnologias > .tecnologias__list {
@@ -974,3 +984,41 @@ a.boton {
   }
 }
 
+.creditos{
+  display: flex;
+  flex-direction: column;
+  gap:10px;
+}
+
+
+.creditos > p {
+  color: var(--texto-suave);
+}
+
+.creditos > p > a {
+  color: var(--texto-suave);
+  text-decoration: none;
+}
+
+.creditos > p > strong{
+  color: var(--texto);
+}
+
+.sugerencias{
+  display: flex;
+  flex-direction: column;
+  gap:10px;
+}
+
+.sugerencias > a{
+  width: 35%;
+  padding:10px;
+  border:none;
+  border-radius:7px;
+  background-color: var(--acento);
+  color: var(--fondo);
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 16px;
+  text-align: center;
+}
