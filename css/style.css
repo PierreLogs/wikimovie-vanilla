@@ -1022,3 +1022,132 @@ a.boton {
   font-size: 16px;
   text-align: center;
 }
+
+.content{
+  display: grid;
+  margin-top: 1.5rem;
+  grid-template-columns: repeat(3, 1fr);
+  gap:20px;
+}
+
+.escribenos > h3{
+  padding: 10px;
+}
+
+.escribenos, .datos-cine {
+  border:1px solid var(--texto-suave);
+  border-radius:7px;
+}
+
+.escribenos > .escribenos__formulario{
+  display:grid;
+  width: 50vw;
+  padding: 1rem;
+  grid-template-columns: repeat(2, 1fr);
+  gap:20px;
+
+  & .nombre{
+    grid-column:1;
+    grid-row:1;
+  }
+  & #nombre{
+    grid-column:1/2;
+    grid-row:2;
+    padding: 14px;
+    background-color: var(--fondo);
+    color:var(--texto-suave);
+    border: 1px solid var(--texto-suave);
+    border-radius: 7px;
+  }
+  & .correo{
+    grid-column:2;
+    grid-row:1;
+  }
+
+  & #correo{
+    grid-column:2;
+    grid-row:2;
+    padding: 14px;
+    background-color: var(--fondo);
+    color:var(--texto-suave);
+    border: 1px solid var(--texto-suave);
+    border-radius: 7px;
+  }
+
+  & .telefono{
+    grid-column:1;
+    grid-row:3;
+  }
+
+  & #telefono{
+    grid-column:1/2;
+    grid-row:4;
+    padding: 14px;
+    background-color: var(--fondo);
+    color:var(--texto-suave);
+    border: 1px solid var(--texto-suave);
+    border-radius: 7px;
+  }
+  & .motivo{
+    grid-column:2;
+    grid-row:3;
+  }
+  & #motivo{
+    grid-column:2;
+    grid-row:4;
+    padding: 14px;
+    background-color: var(--fondo);
+    color:var(--texto-suave);
+    border: 1px solid var(--texto-suave);
+    border-radius: 7px;
+  }
+  & .mensaje{
+    grid-column:1;
+    grid-row:5;
+  }
+  & #mensaje{
+    grid-column:1;
+    grid-row:6;
+    padding: 14px;
+    background-color: var(--fondo);
+    color:var(--texto-suave);
+    border: 1px solid var(--texto-suave);
+    border-radius: 7px;
+  }
+  & .enviar{
+    grid-column:1;
+    grid-row:7;
+  }
+}
+
+.enviar {
+  width: 130px;
+  background-color: var(--acento);
+  padding: 8px;
+  border:none;
+  border-radius: 7px;
+  &:hover{
+    background-color: var(--ok);
+  }
+}
+
+.datos-cine{
+  display:flex;
+  flex-direction: column;
+  height: 42vh;
+  padding: 1rem;
+  gap:10px;
+}
+
+.datos-cine > img{
+  width: 250px;
+  height: 140px;
+}
+
+.datos-cine > p{
+  color: var(--texto-suave);
+}
+
+.datos-cine > p > strong{
+  color: var(--texto);
+}
