@@ -820,6 +820,16 @@ a.boton {
   }
 }
 
+/* Evitar que los controles select excedan sus contenedores */
+.Grid__menu > .menu__prices > .menu__prices__select,
+.escribenos__formulario > select {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
 .container__grid{
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -859,6 +869,24 @@ a.boton {
 .container__grid > .sugerencias {
   grid-column: 3;
   grid-row: 4;
+}
+
+@media (max-width: 600px) {
+  .container__grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+  }
+
+  .container__grid > .proyecto,
+  .container__grid > .funcionalidades,
+  .container__grid > .equipo,
+  .container__grid > .datos,
+  .container__grid > .tecnologias,
+  .container__grid > .creditos,
+  .container__grid > .sugerencias {
+    grid-column: auto;
+    grid-row: auto;
+  }
 }
 
 .proyecto,
@@ -1026,7 +1054,7 @@ a.boton {
 .content{
   display: grid;
   margin-top: 1.5rem;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap:20px;
 }
 
@@ -1041,7 +1069,8 @@ a.boton {
 
 .escribenos > .escribenos__formulario{
   display:grid;
-  width: 50vw;
+  width: 100%;
+  min-width: 0;
   padding: 1rem;
   grid-template-columns: repeat(2, 1fr);
   gap:20px;
@@ -1150,4 +1179,88 @@ a.boton {
 
 .datos-cine > p > strong{
   color: var(--texto);
+}
+
+@media (max-width: 1100px) {
+  .content{
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .content > .escribenos,
+  .content > .datos-cine {
+    min-width: 0;
+  }
+
+  .escribenos > .escribenos__formulario{
+    width: 100%;
+    min-width: 0;
+    grid-template-columns: repeat(2, minmax(0,1fr));
+  }
+
+  .escribenos__formulario > input,
+  .escribenos__formulario > select,
+  .escribenos__formulario > textarea{
+    width: 100%;
+    min-width: 0;
+  }
+
+  .datos-cine{
+    height: auto;
+    min-width: 0;
+  }
+
+  .datos-cine > img{
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    object-fit: contain;
+  }
+}
+
+@media (max-width: 800px) {
+  .content {
+    grid-template-columns: 1fr;
+  }
+
+  .escribenos > .escribenos__formulario {
+    width: 100%;
+  }
+
+  .datos-cine > img {
+    align-self: center;
+  }
+}
+
+@media (max-width: 600px) {
+
+  /* Los campos pasan a una sola columna */
+  .escribenos > .escribenos__formulario {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  /* Se eliminan las posiciones fijas de los elementos */
+  .escribenos__formulario > * {
+    grid-column: 1;
+    grid-row: auto;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .escribenos__formulario > #mensaje{
+    min-height: 120px;
+  }
+
+  .escribenos__formulario > textarea {
+    min-height: 120px;
+  }
+
+  .escribenos__formulario > .enviar {
+    width: 100%;
+  }
+
+  .datos-cine > img {
+    max-width: 100%;
+  }
 }
